@@ -1,0 +1,1 @@
+export {CommonTitle} from './src/main/ets/components/Common'

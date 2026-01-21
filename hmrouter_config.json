@@ -1,0 +1,8 @@
+{
+  "scanDir": [
+    "src/main/ets/components",
+    "src/main/ets/pages",
+    "src/main/ets/views"
+  ],
+  "savGeneratedFile": false
+}

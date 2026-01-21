@@ -1,0 +1,16 @@
+{
+  "name": "default",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "user": "file:../../features/user",
+    "chat": "file:../../features/chat",
+    "@ohos/utils": "file:../../commons/utils",
+    "my": "file:../../features/my",
+    "@ohos/websocket_util": 'file:../../commons/webSocket',
+    "address": "file:../../features/address"
+  }
+}
